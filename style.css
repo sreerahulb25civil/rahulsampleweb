@@ -1,0 +1,58 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    background: #232f3e;
+    padding: 15px;
+    color: white;
+}
+
+.nav-links a {
+    margin-right: 15px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn {
+    padding: 7px 15px;
+    background: #ffa41c;
+    border-radius: 5px;
+}
+
+/* Forms */
+.form-container {
+    width: 350px;
+    margin: 40px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+}
+
+.btn-primary {
+    width: 100%;
+    padding: 12px;
+    background: #ffa41c;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 60px;
+    background: #fff;
+}
